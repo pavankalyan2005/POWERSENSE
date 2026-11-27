@@ -273,7 +273,7 @@ export default function App() {
                     <span className="w-2 h-2 rounded-full bg-amber-400 animate-ping" />
                   </h4>
                   <p className="text-xs text-slate-300 mt-0.5">
-                    FastAPI backend service is initializing or unreachable on port 8000. Retrying connection automatically...
+                    FastAPI backend service is initializing. Connecting automatically...
                   </p>
                 </div>
               </div>

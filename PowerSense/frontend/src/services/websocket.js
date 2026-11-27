@@ -43,38 +43,27 @@ class WebSocketService {
   }
 
   getWsUrl() {
-    // 1. Explicit full WS URL from env
-    if (import.meta.env?.VITE_WS_URL) {
-      return import.meta.env.VITE_WS_URL;
-    }
-
-    // 2. Base WS URL from env (e.g. ws://localhost:8000)
-    if (import.meta.env?.VITE_WS_BASE_URL) {
-      const base = import.meta.env.VITE_WS_BASE_URL.replace(/\/+$/, '');
-      return `${base}/ws/live`;
-    }
-
-    // 3. Fallback derived from VITE_API_BASE_URL
-    if (import.meta.env?.VITE_API_BASE_URL) {
-      const apiUrl = import.meta.env.VITE_API_BASE_URL.replace(/\/+$/, '');
-      const wsUrl = apiUrl.replace(/^http:/i, 'ws:').replace(/^https:/i, 'wss:');
-      return `${wsUrl}/ws/live`;
-    }
-
-    // 4. Dynamic derivation from window.location for local dev & production
     if (typeof window !== 'undefined' && window.location) {
       const isSecure = window.location.protocol === 'https:';
       const wsProto = isSecure ? 'wss:' : 'ws:';
-      const hostname = window.location.hostname || 'localhost';
+      const host = window.location.hostname || 'localhost';
       const port = window.location.port;
+      const isLocalDev = (host === 'localhost' || host === '127.0.0.1') && (port === '5173' || port === '5174' || port === '3000');
 
-      // If local dev server (port 5173, 5174, 3000), backend is on port 8000
-      if (port === '5173' || port === '5174' || port === '3000' || !port) {
+      // Local development with separate Vite dev server and FastAPI backend
+      if (isLocalDev) {
+        if (import.meta.env?.VITE_WS_URL) {
+          return import.meta.env.VITE_WS_URL;
+        }
+        if (import.meta.env?.VITE_WS_BASE_URL) {
+          const base = import.meta.env.VITE_WS_BASE_URL.replace(/\/+$/, '');
+          return `${base}/ws/live`;
+        }
         const wsPort = import.meta.env?.VITE_WS_PORT || '8000';
-        return `${wsProto}//${hostname}:${wsPort}/ws/live`;
+        return `${wsProto}//${host}:${wsPort}/ws/live`;
       }
 
-      // Production deployment where frontend & backend share host/proxy
+      // Production deployment: frontend & backend share same host and SSL protocol
       return `${wsProto}//${window.location.host}/ws/live`;
     }
 

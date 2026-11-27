@@ -6,22 +6,25 @@
 import axios from 'axios';
 
 const getApiBaseUrl = () => {
-  if (import.meta.env?.VITE_API_BASE_URL) {
-    return import.meta.env.VITE_API_BASE_URL;
-  }
   if (typeof window !== 'undefined' && window.location) {
     const proto = window.location.protocol; // 'http:' or 'https:'
     const host = window.location.hostname || 'localhost';
     const port = window.location.port;
-    // If running in local Vite dev server (port 5173, 5174, 3000), backend is on 8000
-    if (port === '5173' || port === '5174' || port === '3000' || !port) {
+    const isLocalDev = (host === 'localhost' || host === '127.0.0.1') && (port === '5173' || port === '5174' || port === '3000');
+    
+    // In local development with Vite dev server, connect to local FastAPI backend on 8000
+    if (isLocalDev) {
+      if (import.meta.env?.VITE_API_BASE_URL) {
+        return import.meta.env.VITE_API_BASE_URL;
+      }
       const apiPort = import.meta.env?.VITE_API_PORT || '8000';
       return `${proto}//${host}:${apiPort}`;
     }
-    // Deployed production origin
+
+    // In production (Railway, Docker, or deployed web origin), always use same origin
     return window.location.origin;
   }
-  return 'http://localhost:8000';
+  return '';
 };
 
 const API_BASE_URL = getApiBaseUrl();
