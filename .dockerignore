@@ -1,0 +1,32 @@
+# Version control
+.git
+.gitignore
+
+# Dependencies
+**/node_modules
+*/node_modules
+node_modules
+
+# Python cache & virtual environments
+**/__pycache__
+*.pyc
+*.pyo
+*.pyd
+.venv
+venv
+env
+
+# Frontend builds (will be built freshly in Stage 1)
+PowerSense/frontend/dist
+
+# Environment & local files
+.env
+.env.local
+PowerSense/frontend/.env
+
+# Large raw dataset files (>100MB)
+PowerSense/data/raw/household_power_consumption.txt
+PowerSense/data/processed/household_energy_cleaned.csv
+*.db.bak
+*.zip
+*.tar.gz

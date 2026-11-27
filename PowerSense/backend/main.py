@@ -12,6 +12,9 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect, Depends
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.staticfiles import StaticFiles
+from fastapi.responses import FileResponse
+from fastapi.exception_handlers import http_exception_handler
+from starlette.exceptions import HTTPException as StarletteHTTPException
 from sqlalchemy.orm import Session
 from sqlalchemy import func
 
@@ -96,7 +99,7 @@ app = FastAPI(
     lifespan=lifespan
 )
 
-# CORS configuration - supports local and deployed origins with credentials
+# CORS configuration - supports local and deployed origins (e.g. Railway domains) with credentials
 app.add_middleware(
     CORSMiddleware,
     allow_origins=[
@@ -109,7 +112,7 @@ app.add_middleware(
         "http://localhost:8000",
         "http://127.0.0.1:8000",
     ],
-    allow_origin_regex=r"^https?://(localhost|127\.0\.0\.1)(:\d+)?$",
+    allow_origin_regex=r"^https?://.*",
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
@@ -305,10 +308,20 @@ async def websocket_live_endpoint(websocket: WebSocket):
         ws_manager.disconnect(websocket)
 
 
-# Mount built frontend static files if available
+# Mount built frontend static files if available, with SPA fallback
 dist_dir = project_root / "frontend" / "dist"
 if dist_dir.exists():
     app.mount("/", StaticFiles(directory=str(dist_dir), html=True), name="frontend")
+
+    @app.exception_handler(StarletteHTTPException)
+    async def spa_exception_handler(request, exc):
+        if exc.status_code == 404:
+            path = request.url.path
+            if not path.startswith(("/api", "/ws", "/docs", "/openapi.json", "/redoc")):
+                index_file = dist_dir / "index.html"
+                if index_file.exists():
+                    return FileResponse(index_file)
+        return await http_exception_handler(request, exc)
 else:
     @app.get("/")
     def root():
@@ -324,4 +337,6 @@ else:
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run("backend.main:app", host="0.0.0.0", port=8000, reload=True)
+    import os
+    port = int(os.environ.get("PORT", 8000))
+    uvicorn.run("backend.main:app", host="0.0.0.0", port=port, reload=False)
