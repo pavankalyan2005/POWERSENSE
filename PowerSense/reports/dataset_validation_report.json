@@ -1,0 +1,74 @@
+{
+  "status": "VALIDATED",
+  "file_name": "household_energy_under_1MB.xlsx",
+  "sheets": [
+    "Sampled Energy Data"
+  ],
+  "columns": [
+    "Household_ID",
+    "Date",
+    "Energy_Consumption_kWh",
+    "Household_Size",
+    "Avg_Temperature_C",
+    "Has_AC",
+    "Peak_Hours_Usage_kWh"
+  ],
+  "summary": {
+    "total_records": 20000,
+    "unique_households": 12857,
+    "start_date": "2025-04-01",
+    "end_date": "2025-04-08",
+    "partial_dates": [
+      "2025-04-08"
+    ],
+    "date_counts": {
+      "2025-04-01": 2857,
+      "2025-04-02": 2857,
+      "2025-04-03": 2857,
+      "2025-04-04": 2857,
+      "2025-04-05": 2857,
+      "2025-04-06": 2857,
+      "2025-04-07": 2857,
+      "2025-04-08": 1
+    },
+    "missing_values": {
+      "Household_ID": 0,
+      "Date": 0,
+      "Energy_Consumption_kWh": 0,
+      "Household_Size": 0,
+      "Avg_Temperature_C": 0,
+      "Has_AC": 0,
+      "Peak_Hours_Usage_kWh": 0
+    },
+    "total_missing": 0,
+    "duplicate_complete_records": 0,
+    "duplicate_household_date_pairs": 0,
+    "negative_consumption_records": 0,
+    "peak_exceeds_total_records": 0
+  },
+  "metrics": {
+    "mean_energy_kwh": 10.582,
+    "median_energy_kwh": 10.4,
+    "min_energy_kwh": 0.5,
+    "max_energy_kwh": 20.0,
+    "mean_household_size": 3.49,
+    "mean_temperature_c": 17.52,
+    "mean_peak_usage_kwh": 4.324,
+    "ac_households_mean_kwh": 12.55,
+    "non_ac_households_mean_kwh": 8.66
+  },
+  "benchmark_checks": {
+    "records_match": true,
+    "households_match": true,
+    "date_range_match": true,
+    "zero_missing": true,
+    "zero_duplicates": true,
+    "mean_energy_match": true,
+    "median_energy_match": true,
+    "ac_mean_match": true,
+    "non_ac_mean_match": true,
+    "zero_negative_consumption": true,
+    "zero_peak_exceeds_total": true
+  },
+  "data_limitation_warning": "Temporal coverage is restricted to 8 calendar days (2025-04-01 to 2025-04-08). April 8, 2025 contains only 1 record and is designated as a partial date. Data lacks sub-hourly (15-min or 1-hour) sequential continuity per household."
+}

@@ -1,0 +1,303 @@
+{
+  "total_records": 90000,
+  "total_households": 12857,
+  "total_energy_kwh": 951478.9,
+  "total_peak_kwh": 388760.1,
+  "mean_energy_kwh": 10.571987777777778,
+  "std_energy_kwh": 5.519494414452133,
+  "median_energy_kwh": 10.4,
+  "min_energy_kwh": 0.5,
+  "max_energy_kwh": 20.0,
+  "mean_peak_kwh": 4.319556666666666,
+  "std_peak_kwh": 2.531432480854807,
+  "median_peak_kwh": 4.0,
+  "min_peak_kwh": 0.2,
+  "max_peak_kwh": 10.0,
+  "mean_temp_c": 17.505802222222222,
+  "std_temp_c": 2.491620619982258,
+  "min_temp_c": 10.0,
+  "max_temp_c": 25.0,
+  "mean_peak_ratio": 0.39990695068472787,
+  "ac_breakdown": {
+    "No": {
+      "count": 45508,
+      "mean_energy": 8.678663092203568,
+      "std_energy": 4.492218428627233,
+      "total_energy": 394948.6,
+      "mean_peak": 3.0382965632416274,
+      "total_peak": 138266.8
+    },
+    "Yes": {
+      "count": 44492,
+      "mean_energy": 12.508547604063653,
+      "std_energy": 5.7938064045569035,
+      "total_energy": 556530.3,
+      "mean_peak": 5.630075069675447,
+      "total_peak": 250493.3
+    }
+  },
+  "household_size_breakdown": {
+    "1": {
+      "count": 15260,
+      "mean_energy": 3.291343381389253,
+      "std_energy": 1.6436961712535292,
+      "total_energy": 50225.9,
+      "mean_peak": 1.3559829619921362,
+      "mean_temp": 17.49278505897772
+    },
+    "2": {
+      "count": 15177,
+      "mean_energy": 6.226836660736641,
+      "std_energy": 1.9895460085778107,
+      "total_energy": 94504.7,
+      "mean_peak": 2.5452790406536203,
+      "mean_temp": 17.525789022863545
+    },
+    "3": {
+      "count": 14651,
+      "mean_energy": 9.177851341205379,
+      "std_energy": 2.345706160152247,
+      "total_energy": 134464.7,
+      "mean_peak": 3.7365981844242713,
+      "mean_temp": 17.504054330762404
+    },
+    "4": {
+      "count": 14882,
+      "mean_energy": 12.249731218922188,
+      "std_energy": 2.749542532095551,
+      "total_energy": 182300.5,
+      "mean_peak": 5.019674774895847,
+      "mean_temp": 17.484954979169466
+    },
+    "5": {
+      "count": 15372,
+      "mean_energy": 15.215469685141818,
+      "std_energy": 3.0956676145686215,
+      "total_energy": 233892.2,
+      "mean_peak": 6.2138043195420245,
+      "mean_temp": 17.511911267239135
+    },
+    "6": {
+      "count": 14658,
+      "mean_energy": 17.471066994132897,
+      "std_energy": 2.67845939748194,
+      "total_energy": 256090.9,
+      "mean_peak": 7.127288852503752,
+      "mean_temp": 17.51516577977896
+    }
+  },
+  "size_by_ac": [
+    {
+      "household_size": 1,
+      "has_ac": "No",
+      "mean": 2.5445176594623087,
+      "count": 7588
+    },
+    {
+      "household_size": 1,
+      "has_ac": "Yes",
+      "mean": 4.029992179353493,
+      "count": 7672
+    },
+    {
+      "household_size": 2,
+      "has_ac": "No",
+      "mean": 4.997937753036437,
+      "count": 7904
+    },
+    {
+      "household_size": 2,
+      "has_ac": "Yes",
+      "mean": 7.5623539117283105,
+      "count": 7273
+    },
+    {
+      "household_size": 3,
+      "has_ac": "No",
+      "mean": 7.4706560167605085,
+      "count": 7637
+    },
+    {
+      "household_size": 3,
+      "has_ac": "Yes",
+      "mean": 11.03668377530653,
+      "count": 7014
+    },
+    {
+      "household_size": 4,
+      "has_ac": "No",
+      "mean": 9.969728854714692,
+      "count": 7413
+    },
+    {
+      "household_size": 4,
+      "has_ac": "Yes",
+      "mean": 14.512638907484268,
+      "count": 7469
+    },
+    {
+      "household_size": 5,
+      "has_ac": "No",
+      "mean": 12.516567818463125,
+      "count": 7756
+    },
+    {
+      "household_size": 5,
+      "has_ac": "Yes",
+      "mean": 17.963983718487395,
+      "count": 7616
+    },
+    {
+      "household_size": 6,
+      "has_ac": "No",
+      "mean": 14.993009708737866,
+      "count": 7210
+    },
+    {
+      "household_size": 6,
+      "has_ac": "Yes",
+      "mean": 19.869938238453276,
+      "count": 7448
+    }
+  ],
+  "date_trend": {
+    "2025-04-01": {
+      "records": 12857,
+      "total_energy_kwh": 135998.9,
+      "mean_energy_kwh": 10.577809753441704,
+      "total_peak_kwh": 55497.3,
+      "mean_peak_kwh": 4.3165046278291985,
+      "mean_temp_c": 17.519569106323406
+    },
+    "2025-04-02": {
+      "records": 12857,
+      "total_energy_kwh": 135977.1,
+      "mean_energy_kwh": 10.576114179046435,
+      "total_peak_kwh": 55582.8,
+      "mean_peak_kwh": 4.3231547017189085,
+      "mean_temp_c": 17.51540017111301
+    },
+    "2025-04-03": {
+      "records": 12857,
+      "total_energy_kwh": 135854.1,
+      "mean_energy_kwh": 10.56654740608229,
+      "total_peak_kwh": 55502.7,
+      "mean_peak_kwh": 4.316924632495916,
+      "mean_temp_c": 17.50144668274092
+    },
+    "2025-04-04": {
+      "records": 12857,
+      "total_energy_kwh": 136034.0,
+      "mean_energy_kwh": 10.580539783775375,
+      "total_peak_kwh": 55599.3,
+      "mean_peak_kwh": 4.324438049311659,
+      "mean_temp_c": 17.488364315159057
+    },
+    "2025-04-05": {
+      "records": 12857,
+      "total_energy_kwh": 135924.1,
+      "mean_energy_kwh": 10.571991911021234,
+      "total_peak_kwh": 55494.2,
+      "mean_peak_kwh": 4.316263514039044,
+      "mean_temp_c": 17.535537061522906
+    },
+    "2025-04-06": {
+      "records": 12857,
+      "total_energy_kwh": 135723.0,
+      "mean_energy_kwh": 10.556350626118068,
+      "total_peak_kwh": 55540.7,
+      "mean_peak_kwh": 4.319880220891343,
+      "mean_temp_c": 17.482585362059577
+    },
+    "2025-04-07": {
+      "records": 12857,
+      "total_energy_kwh": 135960.5,
+      "mean_energy_kwh": 10.574823053589485,
+      "total_peak_kwh": 55540.5,
+      "mean_peak_kwh": 4.319864665162946,
+      "mean_temp_c": 17.497658862876253
+    },
+    "2025-04-08": {
+      "records": 1,
+      "total_energy_kwh": 7.2,
+      "mean_energy_kwh": 7.2,
+      "total_peak_kwh": 2.6,
+      "mean_peak_kwh": 2.6,
+      "mean_temp_c": 18.2
+    }
+  },
+  "correlations": {
+    "energy_consumption_kwh": {
+      "energy_consumption_kwh": 1.0,
+      "household_size": 0.894,
+      "avg_temperature_c": 0.0333,
+      "peak_hours_usage_kwh": 0.9676,
+      "ac_code": 0.3469
+    },
+    "household_size": {
+      "energy_consumption_kwh": 0.894,
+      "household_size": 1.0,
+      "avg_temperature_c": 0.001,
+      "peak_hours_usage_kwh": 0.7945,
+      "ac_code": 0.0094
+    },
+    "avg_temperature_c": {
+      "energy_consumption_kwh": 0.0333,
+      "household_size": 0.001,
+      "avg_temperature_c": 1.0,
+      "peak_hours_usage_kwh": 0.0317,
+      "ac_code": -0.001
+    },
+    "peak_hours_usage_kwh": {
+      "energy_consumption_kwh": 0.9676,
+      "household_size": 0.7945,
+      "avg_temperature_c": 0.0317,
+      "peak_hours_usage_kwh": 1.0,
+      "ac_code": 0.5119
+    },
+    "ac_code": {
+      "energy_consumption_kwh": 0.3469,
+      "household_size": 0.0094,
+      "avg_temperature_c": -0.001,
+      "peak_hours_usage_kwh": 0.5119,
+      "ac_code": 1.0
+    }
+  },
+  "outlier_threshold_upper": 28.0,
+  "outlier_count_upper": 0,
+  "max_capacity_reached_20kwh": 7187,
+  "low_consumption_under_1kwh": 1535,
+  "critical_peak_usage_over_8kwh": 11920,
+  "tariff_rate": 0.25,
+  "total_cost_usd": 237869.725,
+  "mean_daily_cost_per_hh": 2.6429969444444446,
+  "ac_daily_cost_avg": 3.127136901015913,
+  "non_ac_daily_cost_avg": 2.169665773050892,
+  "temperature_bracket_breakdown": {
+    "10-14C": {
+      "count": 7276,
+      "mean_energy": 10.311874656404617,
+      "mean_peak": 4.19590434304563
+    },
+    "14-17C": {
+      "count": 31064,
+      "mean_energy": 10.435153232037084,
+      "mean_peak": 4.263961498841103
+    },
+    "17-20C": {
+      "count": 37706,
+      "mean_energy": 10.626271680899592,
+      "mean_peak": 4.342932159338036
+    },
+    "20-23C": {
+      "count": 12645,
+      "mean_energy": 10.855832344800316,
+      "mean_peak": 4.443226571767497
+    },
+    "23-26C": {
+      "count": 1175,
+      "mean_energy": 11.07540425531915,
+      "mean_peak": 4.5052765957446805
+    }
+  }
+}

@@ -1,0 +1,230 @@
+{
+  "is_model_trained": true,
+  "model_version": "Autoencoder_Tabular_v1.0",
+  "threshold": 0.064253,
+  "threshold_percentile": 99.0,
+  "total_records_evaluated": 20000,
+  "normal_pattern_count": 19776,
+  "potential_anomaly_count": 224,
+  "anomaly_percentage": 1.12,
+  "critical_count": 48,
+  "warning_count": 176,
+  "metrics": {
+    "val_mae": 0.104715,
+    "val_rmse": 0.136579,
+    "supervised_metrics_status": "NULL (Ground-truth labels unavailable for unsupervised operational dataset)"
+  },
+  "training_history": {
+    "loss": [
+      0.19613848626613617,
+      0.05267217382788658,
+      0.04899173974990845,
+      0.04550279304385185,
+      0.04060206934809685,
+      0.04011083394289017,
+      0.03676746413111687,
+      0.033175479620695114,
+      0.03173987194895744,
+      0.028591351583600044,
+      0.02681063674390316,
+      0.027483869343996048,
+      0.02930925041437149,
+      0.025813933461904526,
+      0.023938888683915138
+    ],
+    "val_loss": [
+      0.08014493435621262,
+      0.047052089124917984,
+      0.029877280816435814,
+      0.027255797758698463,
+      0.027507975697517395,
+      0.05591275915503502,
+      0.04394340142607689,
+      0.03371836990118027,
+      0.06347872316837311,
+      0.03727911040186882,
+      0.060091063380241394,
+      0.02484220452606678,
+      0.018670838326215744,
+      0.01782633177936077,
+      0.01865391433238983
+    ]
+  },
+  "histogram": [
+    {
+      "bin_start": 0.001,
+      "bin_end": 0.0095,
+      "label": "0.001-0.009",
+      "count": 2473,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0095,
+      "bin_end": 0.0179,
+      "label": "0.009-0.018",
+      "count": 9070,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0179,
+      "bin_end": 0.0263,
+      "label": "0.018-0.026",
+      "count": 5243,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0263,
+      "bin_end": 0.0347,
+      "label": "0.026-0.035",
+      "count": 1675,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0347,
+      "bin_end": 0.0431,
+      "label": "0.035-0.043",
+      "count": 726,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0431,
+      "bin_end": 0.0515,
+      "label": "0.043-0.052",
+      "count": 341,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0515,
+      "bin_end": 0.0599,
+      "label": "0.052-0.060",
+      "count": 202,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0599,
+      "bin_end": 0.0684,
+      "label": "0.060-0.068",
+      "count": 92,
+      "is_above_threshold": false
+    },
+    {
+      "bin_start": 0.0684,
+      "bin_end": 0.0768,
+      "label": "0.068-0.077",
+      "count": 58,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.0768,
+      "bin_end": 0.0852,
+      "label": "0.077-0.085",
+      "count": 39,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.0852,
+      "bin_end": 0.0936,
+      "label": "0.085-0.094",
+      "count": 29,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.0936,
+      "bin_end": 0.102,
+      "label": "0.094-0.102",
+      "count": 12,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.102,
+      "bin_end": 0.1104,
+      "label": "0.102-0.110",
+      "count": 11,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1104,
+      "bin_end": 0.1189,
+      "label": "0.110-0.119",
+      "count": 8,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1189,
+      "bin_end": 0.1273,
+      "label": "0.119-0.127",
+      "count": 8,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1273,
+      "bin_end": 0.1357,
+      "label": "0.127-0.136",
+      "count": 2,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1357,
+      "bin_end": 0.1441,
+      "label": "0.136-0.144",
+      "count": 2,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1441,
+      "bin_end": 0.1525,
+      "label": "0.144-0.153",
+      "count": 5,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1525,
+      "bin_end": 0.1609,
+      "label": "0.153-0.161",
+      "count": 0,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1609,
+      "bin_end": 0.1693,
+      "label": "0.161-0.169",
+      "count": 2,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1693,
+      "bin_end": 0.1778,
+      "label": "0.169-0.178",
+      "count": 1,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1778,
+      "bin_end": 0.1862,
+      "label": "0.178-0.186",
+      "count": 0,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1862,
+      "bin_end": 0.1946,
+      "label": "0.186-0.195",
+      "count": 0,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.1946,
+      "bin_end": 0.203,
+      "label": "0.195-0.203",
+      "count": 0,
+      "is_above_threshold": true
+    },
+    {
+      "bin_start": 0.203,
+      "bin_end": 0.2114,
+      "label": "0.203-0.211",
+      "count": 1,
+      "is_above_threshold": true
+    }
+  ]
+}

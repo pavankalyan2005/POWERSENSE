@@ -1,0 +1,2 @@
+total_test_samples,anomalies_detected,anomaly_rate_percent,mean_test_error,max_test_error
+5166,51,0.99,0.008242,0.033122

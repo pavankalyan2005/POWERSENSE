@@ -1,0 +1,60 @@
+# Dependencies
+node_modules/
+*/node_modules/
+*/*/node_modules/
+
+# Production builds
+dist/
+build/
+PowerSense/frontend/dist/
+
+# Python cache & virtual environments
+__pycache__/
+*/__pycache__/
+*/*/__pycache__/
+*/*/*/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+ENV/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Testing & linting
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.nox/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+!.env.example
+PowerSense/frontend/.env
+
+# Temporary / backup database files
+*.db.bak
+*.sqlite.bak
+
+# Large dataset files (>100 MB exceeds GitHub file size limit)
+# Note: Raw UCI ID 235 dataset is automatically downloaded by ml/preprocessing.py
+PowerSense/data/raw/household_power_consumption.txt
+PowerSense/data/processed/household_energy_cleaned.csv
+*.zip
+*.tar.gz
